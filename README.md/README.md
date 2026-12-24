@@ -149,6 +149,7 @@ RPC node providers are used to connect to the Solana network.&#x20;
 * [**Solana Public RPC**](https://docs.solana.com/cluster/rpc-endpoints) - Official public RPC endpoints (rate limited)
 * [**Alchemy**](https://www.alchemy.com/solana) - Enterprise-grade Solana RPC with enhanced APIs
 * [**GenesysGo**](https://genesysgo.com/) - Solana RPC provider with global infrastructure
+* [**Carbium**](https://carbium.sh/) - Yellowstone gRPC (Carbon Stream), Solana RPC, DAS, WebSocket and a Quote API, with a free RPC key
 
 ### Security on Solana
 
